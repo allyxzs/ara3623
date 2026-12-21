@@ -1,0 +1,10 @@
+name: ara3623
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coast & Harbors Elevation & Effort Estimator — estimates effort for coastal legs with a Naismith-style model: time, climb per km, effort score and energy (ARA 3623, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3623:
+    main: src/main.cr
